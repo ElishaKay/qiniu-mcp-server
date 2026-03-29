@@ -229,3 +229,8 @@ uv --directory . run qiniu-mcp-server --transport sse --port 8000
 
 
 
+
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/qiniu-qiniu-mcp-server).
+
